@@ -1,1 +1,1 @@
-# semana-8-versionamento
+[![linha-de-montagem](https://github.com/kaelzin135-netizen/semana-8-versionamento/actions/workflows/main.yml/badge.svg)](https://github.com/kaelzin135-netizen/semana-8-versionamento/actions/workflows/main.yml)
